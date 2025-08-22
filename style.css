@@ -1,0 +1,13 @@
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;font-family:Inter,Arial}
+body{background:#05060a;color:#f0f4ff}
+#game{width:100vw;height:100vh;display:block;background:radial-gradient(1200px 600px at 50% 100%, rgba(0,255,225,0.06), transparent 60%),
+linear-gradient(180deg,#0c0f1a 0%, #090c16 60%, #060710 100%)}
+#overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.screen{pointer-events:auto;text-align:center;background:rgba(0,0,0,0.45);backdrop-filter:blur(6px);padding:24px 28px;border:1px solid #2a6fff22;border-radius:16px;box-shadow:0 10px 50px rgba(0,0,0,0.4)}
+.screen h1{margin:6px 0 4px;font-size:26px;font-weight:700;letter-spacing:1px;opacity:0.9}
+.screen h2{margin:4px 0 12px;font-size:34px;letter-spacing:2px}
+.btn{padding:12px 18px;border-radius:12px;border:1px solid #356ad9;background:#0e1a34;color:#e9f0ff;font-weight:700;cursor:pointer}
+.btn:hover{background:#13214a}
+.hidden{display:none}
+.shimmer{background:linear-gradient(90deg,#ffd84d,#ff8df3,#6ad5ff,#ffd84d);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shine 2.5s linear infinite}
+@keyframes shine{to{background-position:200% center}}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Goldy Temple Run</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="overlay">
+  <div id="title" class="screen">
+    <h1><span class="shimmer">GoldyPorter</span> Presents</h1>
+    <h2>GOLDY TEMPLE RUN</h2>
+    <p>← → move &nbsp; • &nbsp; ↑ jump &nbsp; • &nbsp; ↓ slide</p>
+    <button id="startBtn" class="btn">Start</button>
+  </div>
+
+  <div id="gameover" class="screen hidden">
+    <h2>Game Over</h2>
+    <p>Score: <span id="finalScore">0</span></p>
+    <p>Best: <span id="bestScore">0</span></p>
+    <button id="restartBtn" class="btn">Restart</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
